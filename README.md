@@ -288,7 +288,7 @@ Android 14 (API 34) emulator, 2560x1800 landscape:
   add/remove, installed-OBB display after a move, Credits dialog.
 
 Quest 2, Quest 3 and Quest Pro use the same Horizon OS installer and storage
-APIs, but only the Quest 3S was available for hardware confirmation. The
+APIs, but only the Quest 3S, and the Quest 2 was available for hardware confirmation. The
 Credits screen, the VR-only launch fallback and the 1.0.1 recovery paths were
 also exercised on the Android 14 emulator.
 
